@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(to bottom, #ffd6e7, #fff0f5);
+
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  z-index: 2;
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 1.2rem;
+
+  border: none;
+  border-radius: 50px;
+
+  background: #ff4f8b;
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #ff2d73;
+}
+
+#message {
+  margin-top: 30px;
+  animation: fadeIn 2s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  color: #ff2d73;
+  font-size: 3rem;
+}
+
+p {
+  color: #444;
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+.floating {
+  position: absolute;
+  bottom: -50px;
+
+  font-size: 2rem;
+
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
